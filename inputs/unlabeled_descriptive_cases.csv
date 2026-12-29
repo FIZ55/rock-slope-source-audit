@@ -1,0 +1,10 @@
+"record_id","source_study_id","source_case_id","study_area","country","source_stability_assessment","ucs_value","rqd_value","discontinuity_spacing_value","persistence_value","aperture_value","jrc_or_roughness_value","infilling_value","weathering_grade","groundwater_ordinal","number_of_joints_identified","number_of_joint_sets","critical_wedge_metric","critical_topple_metric","critical_planar_metric"
+"RS-101","ST03","Cajas-Slope-1","Cajas Massif","Ecuador","Susceptible to planar failure",50,91,10,4,0,5,6,3,1,148,3,36.5,0,44
+"RS-102","ST03","Cajas-Slope-2","Cajas Massif","Ecuador","Susceptible to planar failure and flexural toppling",40,77,10,4,0,5,6,3,1,165,3,12,96.43,1
+"RS-103","ST03","Cajas-Slope-3","Cajas Massif","Ecuador","Susceptible to planar and wedge failure",50,91,10,4,0,5,6,3,1,200,2,12,12.5,1
+"RS-104","ST04","Weito-Slope-1","Proposed Weito Dam reservoir","Ethiopia","SMR 62, Good II; overall stable with possible block failure",50,72.1,3.95,6,0,3,6,5,2,16,3,12,0,1
+"RS-105","ST04","Weito-Slope-2","Proposed Weito Dam reservoir","Ethiopia","SMR 53, Normal III; partially stable",33,85.3,14.5,0,0,0,0,0,1,16,3,12,0,1
+"RS-106","ST04","Weito-Slope-3","Proposed Weito Dam reservoir","Ethiopia","SMR 73, Good II; overall stable with possible block failure",33.42,78.7,18.9,6,1,5,6,6,1,16,3,12,0,1
+"RS-107","ST04","Weito-Slope-4","Proposed Weito Dam reservoir","Ethiopia","SMR 74, Good II; overall stable with possible block failure",60.96,95,47.75,6,0,3,6,5,1,16,3,12,0,1
+"RS-108","ST04","Weito-Slope-5","Proposed Weito Dam reservoir","Ethiopia","SMR 51, Normal III; partially stable",30.25,82,17.9,2,1,3,6,2,2,16,3,12,0,1
+"RS-109","ST04","Weito-Slope-6","Proposed Weito Dam reservoir","Ethiopia","SMR 61, Good II; overall stable with possible block failure",10.5,65,27.85,4,4,1,0,1,1,16,3,12,0,1

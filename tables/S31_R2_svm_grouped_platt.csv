@@ -1,0 +1,7 @@
+"arm","method","BA","AUC","Brier","negative_slopes","folds"
+"A","internal Platt scaling (ungrouped)",0.842412362834963,0.893610655386352,0.0930317145449238,,50
+"A","Platt scaling on group-held-out values",0.850324127540846,0.893610655386352,0.0929780729631764,0,50
+"B","internal Platt scaling (ungrouped)",0.878979646428563,0.896810476140933,0.0891728681825399,,50
+"B","Platt scaling on group-held-out values",0.878493535317452,0.896810476140933,0.0892475050659688,0,50
+"C","internal Platt scaling (ungrouped)",0.497647058823529,0.59391484934341,0.172920551257533,,50
+"C","Platt scaling on group-held-out values",0.498958333333333,0.642199917216713,0.173413514582173,2,50

@@ -1,0 +1,9 @@
+# 02c_inner_folds.R - composition of the nested (inner) tuning folds; regenerates the same partitions as tune_model()
+a <- commandArgs(FALSE); sd_ <- dirname(normalizePath(sub("--file=", "", a[grep("--file=", a)]))); ana <- normalizePath(file.path(sd_, "..")); source(file.path(sd_, "lib_models.R"))
+Tb <- file.path(ana, "tables"); D <- file.path(ana, "data"); S0 <- read.csv(file.path(Tb, "S0_fold_assignments.csv")); S0 <- S0[S0$scope == "pooled", ]
+U <- read.csv(file.path(D, "analysis_units_reconstructed.csv")); A0 <- read.csv(file.path(D, "contaminated_matrix_negative_control.csv")); IS <- read.csv(file.path(D, "ismail_transcribed_78_panels.csv")); BB <- read.csv(file.path(D, "borja_transcribed_30_slopes.csv"))
+cA <- unname(c(setNames(IS$cluster, IS$id), setNames(BB$cluster, sprintf("EC-%02d", BB$slope)))[A0$id]); z <- list(A = list(y = A0$y, s = as.integer(A0$source == "Ecuador"), cl = cA), C = list(y = U$y, s = as.integer(U$source == "Ecuador"), cl = U$cluster))
+o <- do.call(rbind, lapply(names(z), function(n) do.call(rbind, lapply(1:10, function(r) do.call(rbind, lapply(1:5, function(f) { q <- z[[n]]; m <- S0[S0$repeat_id == r, ]; fo <- m$fold[match(q$cl, m$cluster)]; t <- fo != f
+  i <- partition(q$cl[t], q$s[t], list(q$y[t]), 3, SEED + r * 10 + f + 7, 300)[q$cl[t]]
+  do.call(rbind, lapply(1:3, function(k) data.frame(arm = n, repeat_id = r, outer_fold = f, inner_fold = k, n = sum(i == k), unstable = sum(q$y[t][i == k]), clusters = length(unique(q$cl[t][i == k])), n_MY = sum(q$s[t][i == k] == 0), n_EC = sum(q$s[t][i == k] == 1)))) }))))))
+write.csv(o, file.path(Tb, "S14_inner_fold_composition.csv"), row.names = FALSE); stopifnot(!anyNA(o)); for (n in names(z)) { v <- o[o$arm == n, ]; cat(n, "n", range(v$n), "unstable", range(v$unstable), "clusters", range(v$clusters), "single-class", sum(v$unstable == 0 | v$unstable == v$n), "of", nrow(v), "\n") }

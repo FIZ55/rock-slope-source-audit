@@ -1,0 +1,2 @@
+"statistic","observed","null_mean","null_q95","p","permutations"
+"AUC of the failure rate of the ten nearest rows (leave-one-out)",0.739598278335725,0.494209091052707,0.554366929698709,0.001,999

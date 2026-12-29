@@ -1,0 +1,100 @@
+"id","source","cluster","y","rqd_rating","joint_sets"
+"BM-01","Malaysia","BM-block01",0,17,3
+"BM-02","Malaysia","BM-block01",0,17,2
+"BM-03","Malaysia","BM-block01",0,17,3
+"BM-04","Malaysia","BM-block01",0,20,3
+"BM-05","Malaysia","BM-block01",0,20,1
+"BM-06","Malaysia","BM-block02",0,20,3
+"BM-07","Malaysia","BM-block02",0,17,2
+"BM-08","Malaysia","BM-block02",0,13,3
+"BM-09","Malaysia","BM-block02",0,20,3
+"BM-10","Malaysia","BM-block02",0,3,3
+"BM-13","Malaysia","BM-block03",0,3,3
+"BM-14","Malaysia","BM-block03",1,17,3
+"BM-15","Malaysia","BM-block03",0,20,1
+"BM-16","Malaysia","BM-block04",0,20,3
+"BM-17","Malaysia","BM-block04",0,8,3
+"BM-18","Malaysia","BM-block04",0,8,3
+"BM-21","Malaysia","BM-block05",0,3,3
+"BM-22","Malaysia","BM-block05",0,20,3
+"BM-23","Malaysia","BM-block05",0,20,1
+"BM-24","Malaysia","BM-block05",0,8,3
+"BM-25","Malaysia","BM-block05",0,20,2
+"BM-26","Malaysia","BM-block06",0,20,3
+"BM-27","Malaysia","BM-block06",0,20,3
+"BM-29","Malaysia","BM-block06",0,20,2
+"BM-30","Malaysia","BM-block06",0,20,3
+"TP-01","Malaysia","TP-block01",0,13,4
+"TP-02","Malaysia","TP-block01",0,20,3
+"TP-03","Malaysia","TP-block01",0,20,3
+"TP-04","Malaysia","TP-block01",0,17,2
+"TP-05","Malaysia","TP-block01",0,20,2
+"TP-06","Malaysia","TP-block02",0,17,3
+"TP-08","Malaysia","TP-block02",0,17,2
+"TP-09","Malaysia","TP-block02",0,13,2
+"TP-10","Malaysia","TP-block02",0,13,1
+"TP-11","Malaysia","TP-block03",0,8,2
+"TP-12","Malaysia","TP-block03",0,20,1
+"TP-14","Malaysia","TP-block03",0,20,2
+"TP-15","Malaysia","TP-block03",0,17,3
+"TP-16","Malaysia","TP-block04",0,20,3
+"TP-17","Malaysia","TP-block04",1,20,3
+"TP-18","Malaysia","TP-block04",0,20,3
+"TP-19","Malaysia","TP-block04",0,20,2
+"TP-20","Malaysia","TP-block04",0,15,3
+"TP-21","Malaysia","TP-block05",0,17,3
+"TP-22","Malaysia","TP-block05",0,20,2
+"TP-23","Malaysia","TP-block05",0,20,3
+"TP-24","Malaysia","TP-block05",0,13,2
+"TP-25","Malaysia","TP-block05",0,20,0
+"TP-26","Malaysia","TP-block06",0,20,3
+"TP-27","Malaysia","TP-block06",0,20,3
+"TP-28","Malaysia","TP-block06",0,17,4
+"TP-29","Malaysia","TP-block06",0,13,2
+"TP-30","Malaysia","TP-block06",0,20,4
+"TP-31","Malaysia","TP-block07",0,8,3
+"TP-32","Malaysia","TP-block07",0,20,4
+"TP-33","Malaysia","TP-block07",0,20,3
+"TP-35","Malaysia","TP-block07",0,17,3
+"TP-36","Malaysia","TP-block08",0,20,2
+"TP-37","Malaysia","TP-block08",0,13,4
+"TP-38","Malaysia","TP-block08",0,17,4
+"TP-39","Malaysia","TP-block08",0,13,2
+"TP-40","Malaysia","TP-block08",0,20,4
+"TP-41","Malaysia","TP-block09",0,20,4
+"TP-42","Malaysia","TP-block09",0,20,3
+"TP-43","Malaysia","TP-block09",0,13,4
+"TP-44","Malaysia","TP-block09",0,17,3
+"TP-45","Malaysia","TP-block09",0,13,3
+"TP-46","Malaysia","TP-block10",0,20,2
+"TP-47","Malaysia","TP-block10",0,17,3
+"TP-48","Malaysia","TP-block10",0,20,3
+"EC-01","Ecuador","EC-CC NN Guayaquil",1,13,3
+"EC-02","Ecuador","EC-CC NN Guayaquil",0,17,3
+"EC-03","Ecuador","EC-CC NN Guayaquil",0,13,3
+"EC-04","Ecuador","EC-Las Aguas",0,20,3
+"EC-05","Ecuador","EC-Bellavista",1,13,4
+"EC-06","Ecuador","EC-Santa Rosa",0,20,3
+"EC-07","Ecuador","EC-Santa Rosa",0,20,3
+"EC-08","Ecuador","EC-Coaque-S. Teresa",1,17,4
+"EC-09","Ecuador","EC-Cahuaji-Cotalo",1,20,4
+"EC-10","Ecuador","EC-Cahuaji-Cotalo",0,20,3
+"EC-11","Ecuador","EC-Cahuaji-Cotalo",1,20,3
+"EC-12","Ecuador","EC-Cahuaji-Cotalo",1,20,3
+"EC-13","Ecuador","EC-Cascada",1,20,3
+"EC-14","Ecuador","EC-Papallacta",1,20,4
+"EC-15","Ecuador","EC-El Cajas",0,20,3
+"EC-16","Ecuador","EC-La Mesa",1,17,4
+"EC-17","Ecuador","EC-La Mesa",1,8,3
+"EC-18","Ecuador","EC-La Mesa",1,13,4
+"EC-19","Ecuador","EC-Pache-Pinas",0,20,3
+"EC-20","Ecuador","EC-Pacha-Ayapamba",1,17,4
+"EC-21","Ecuador","EC-Pacha-Ayapamba",1,17,4
+"EC-22","Ecuador","EC-Ambato-Guaranda",0,20,3
+"EC-23","Ecuador","EC-Ambato-Guaranda",1,13,4
+"EC-24","Ecuador","EC-San Juan",1,13,3
+"EC-25","Ecuador","EC-San Juan",1,17,3
+"EC-26","Ecuador","EC-San Juan",1,20,3
+"EC-27/28","Ecuador","EC-Cashisagua",1,17,3
+"EC-29","Ecuador","EC-Cashisagua",1,20,3
+"EC-30","Ecuador","EC-Gallo Rumi",0,13,4

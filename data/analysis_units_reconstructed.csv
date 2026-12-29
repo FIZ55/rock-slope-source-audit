@@ -1,0 +1,100 @@
+"id","source","site","cluster","fos_text","y","rqd_rating","joint_sets","y_compiled","c_ucs","c_rqd","c_spacing","c_persistence","c_aperture","c_jrc","c_weathering","c_joints","c_sets","c_wedge","c_topple","c_planar"
+"BM-01","Malaysia","Bukit Merah","BM-block01","7.39",0,17,3,0,4,17,15,2,4,3,3,9,3,1,0,0
+"BM-02","Malaysia","Bukit Merah","BM-block01","4.62",0,17,2,0,4,17,15,4,5,5,5,9,2,2,0,0
+"BM-03","Malaysia","Bukit Merah","BM-block01","1.89",0,17,3,0,4,17,15,4,5,5,5,45,3,14,1,0
+"BM-04","Malaysia","Bukit Merah","BM-block01","1.27",0,20,3,0,4,20,15,2,4,3,5,12,3,0,0,1
+"BM-05","Malaysia","Bukit Merah","BM-block01","1.08",0,20,1,0,2,20,10,2,4,3,2,6,1,9,0,0
+"BM-06","Malaysia","Bukit Merah","BM-block02","6.86",0,20,3,0,2,20,5,4,5,5,3,6,3,6,9,0
+"BM-07","Malaysia","Bukit Merah","BM-block02","1.59",0,17,2,0,2,17,10,4,5,5,3,7,2,3,0,0
+"BM-08","Malaysia","Bukit Merah","BM-block02","5.91",0,13,3,0,4,13,10,4,5,5,5,7,3,6,3,0
+"BM-09","Malaysia","Bukit Merah","BM-block02","2.24",0,20,3,0,4,20,10,2,4,3,3,6,3,20,0,0
+"BM-10","Malaysia","Bukit Merah","BM-block02","6.99",0,3,3,0,4,3,8,2,4,3,3,8,3,4,1,0
+"BM-13","Malaysia","Bukit Merah","BM-block03","1.39",0,3,3,1,4,3,8,2,4,3,1,25,3,13,20,3
+"BM-14","Malaysia","Bukit Merah","BM-block03","0.84",1,17,3,0,4,17,10,2,4,3,3,17,3,11,2,3
+"BM-15","Malaysia","Bukit Merah","BM-block03","6.78",0,20,1,0,4,20,15,2,4,3,3,13,1,1,4,0
+"BM-16","Malaysia","Bukit Merah","BM-block04","5.09",0,20,3,0,4,20,10,4,5,5,5,11,3,2,1,0
+"BM-17","Malaysia","Bukit Merah","BM-block04","1.49",0,8,3,0,4,8,8,4,1,3,3,7,3,12,0,0
+"BM-18","Malaysia","Bukit Merah","BM-block04","1.17",0,8,3,,,,,,,,,,,,,
+"BM-21","Malaysia","Bukit Merah","BM-block05","1.44",0,3,3,0,2,3,10,4,1,3,5,23,3,3,0,1
+"BM-22","Malaysia","Bukit Merah","BM-block05","1.28",0,20,3,0,7,20,10,4,1,3,5,4,3,5,0,0
+"BM-23","Malaysia","Bukit Merah","BM-block05","5.51",0,20,1,0,4,20,10,4,1,3,3,8,1,10,0,0
+"BM-24","Malaysia","Bukit Merah","BM-block05","1.38",0,8,3,0,4,8,10,4,1,3,5,7,3,4,0,0
+"BM-25","Malaysia","Bukit Merah","BM-block05","1.12",0,20,2,0,4,20,10,4,1,3,3,28,2,4,6,3
+"BM-26","Malaysia","Bukit Merah","BM-block06","4.97",0,20,3,0,4,20,15,4,1,3,3,8,3,10,0,0
+"BM-27","Malaysia","Bukit Merah","BM-block06","3.91",0,20,3,0,4,20,15,4,1,3,3,10,3,3,0,0
+"BM-29","Malaysia","Bukit Merah","BM-block06","1.73",0,20,2,0,4,20,15,4,1,3,1,10,2,1,0,0
+"BM-30","Malaysia","Bukit Merah","BM-block06","1.98",0,20,3,0,4,20,15,4,1,3,3,6,3,1,1,0
+"TP-01","Malaysia","Twin Peak","TP-block01","1.26",0,13,4,0,4,13,10,10,0,7,5,10,4,18,0,2
+"TP-02","Malaysia","Twin Peak","TP-block01","1.71",0,20,3,0,4,20,15,14.5,1,8,5,11,3,12,0,1
+"TP-03","Malaysia","Twin Peak","TP-block01","1.25",0,20,3,0,4,20,15,10,1,9,5,10,3,2,0,1
+"TP-04","Malaysia","Twin Peak","TP-block01","1.67",0,17,2,0,4,17,10,2,0,8,5,10,2,2,0,0
+"TP-05","Malaysia","Twin Peak","TP-block01","1.67",0,20,2,0,4,20,15,10,0,9,5,9,2,4,0,1
+"TP-06","Malaysia","Twin Peak","TP-block02","1.51",0,17,3,0,4,17,10,15,0,7,5,12,3,6,0,0
+"TP-08","Malaysia","Twin Peak","TP-block02","1.47",0,17,2,0,2,17,10,10,0,10,3,9,2,4,0,1
+"TP-09","Malaysia","Twin Peak","TP-block02","1.21",0,13,2,0,2,13,10,2,0,7,3,8,2,14,0,3
+"TP-10","Malaysia","Twin Peak","TP-block02","3.06",0,13,1,0,4,13,10,5,0,8,3,8,1,12,0,2
+"TP-11","Malaysia","Twin Peak","TP-block03","2.93",0,8,2,0,4,8,8,2,0,6,5,14,2,6,0,0
+"TP-12","Malaysia","Twin Peak","TP-block03","3.34",0,20,1,0,4,20,10,2,0,7,5,13,1,3,0,0
+"TP-14","Malaysia","Twin Peak","TP-block03","1.58",0,20,2,0,4,20,10,15,0,5,5,13,2,5,0,0
+"TP-15","Malaysia","Twin Peak","TP-block03","1.46",0,17,3,0,4,17,15,15,0,6,5,16,3,21,0,3
+"TP-16","Malaysia","Twin Peak","TP-block04","1.45",0,20,3,0,4,20,10,5,0,6,5,16,3,33,0,5
+"TP-17","Malaysia","Twin Peak","TP-block04","0.68",1,20,3,1,4,20,10,9.5,0,5,5,16,3,32,0,3
+"TP-18","Malaysia","Twin Peak","TP-block04","1.38",0,20,3,0,4,20,15,5,0,5,5,16,3,43,0,3
+"TP-19","Malaysia","Twin Peak","TP-block04","1.55",0,20,2,0,4,20,15,2,0,6,5,16,2,4,0,0
+"TP-20","Malaysia","Twin Peak","TP-block04","1.54",0,15,3,0,4,15,15,15,0,6,5,18,3,17,0,1
+"TP-21","Malaysia","Twin Peak","TP-block05","1.52",0,17,3,0,4,17,10,10,0,8,5,14,3,2,0,1
+"TP-22","Malaysia","Twin Peak","TP-block05","1.02",0,20,2,0,4,20,10,15,1,6,3,10,2,15,0,2
+"TP-23","Malaysia","Twin Peak","TP-block05","1.55",0,20,3,0,4,20,15,10,1,5,3,12,3,2,0,1
+"TP-24","Malaysia","Twin Peak","TP-block05","3.12",0,13,2,0,4,13,10,2,0,7,2,41,2,374,0,13
+"TP-25","Malaysia","Twin Peak","TP-block05","1.54",0,20,0,0,4,20,15,10,0,7,1,0,0,0,0,0
+"TP-26","Malaysia","Twin Peak","TP-block06","4.78",0,20,3,0,4,20,10,15,0,7,3,28,3,30,0,0
+"TP-27","Malaysia","Twin Peak","TP-block06","1.61",0,20,3,0,4,20,10,10,0,6,3,29,3,180,0,0
+"TP-28","Malaysia","Twin Peak","TP-block06","1.58",0,17,4,0,2,17,10,12,0,5,3,62,4,1233,0,27
+"TP-29","Malaysia","Twin Peak","TP-block06","1.26",0,13,2,0,2,13,10,2,0,6,3,22,2,139,0,8
+"TP-30","Malaysia","Twin Peak","TP-block06","1.53",0,20,4,0,4,20,10,4.5,0,5,3,41,4,0,0,5
+"TP-31","Malaysia","Twin Peak","TP-block07","1.68",0,8,3,0,4,8,8,3,0,5,3,37,3,379,0,12
+"TP-32","Malaysia","Twin Peak","TP-block07","2.84",0,20,4,0,4,20,10,10,0,7,2,39,4,387,0,14
+"TP-33","Malaysia","Twin Peak","TP-block07","5.33",0,20,3,0,4,20,10,2,0,9,2,34,3,265,0,10
+"TP-35","Malaysia","Twin Peak","TP-block07","1.54",0,17,3,0,4,17,8,15,0,7,3,34,3,199,0,5
+"TP-36","Malaysia","Twin Peak","TP-block08","1.25",0,20,2,0,4,20,10,10,0,5,3,37,2,284,0,0
+"TP-37","Malaysia","Twin Peak","TP-block08","1.15",0,13,4,0,2,13,10,9,0,5,3,38,4,230,0,5
+"TP-38","Malaysia","Twin Peak","TP-block08","1.52",0,17,4,0,2,17,8,3,0,4,3,27,4,117,0,6
+"TP-39","Malaysia","Twin Peak","TP-block08","2.71",0,13,2,0,4,13,10,4,0,4,3,19,2,89,0,0
+"TP-40","Malaysia","Twin Peak","TP-block08","1.86",0,20,4,0,4,20,10,1,0,3,3,44,4,593,0,23
+"TP-41","Malaysia","Twin Peak","TP-block09","1.74",0,20,4,0,4,20,15,11.5,0,5,3,27,4,132,0,6
+"TP-42","Malaysia","Twin Peak","TP-block09","1.55",0,20,3,0,4,20,15,16.5,0,8,3,26,3,5,0,0
+"TP-43","Malaysia","Twin Peak","TP-block09","1.42",0,13,4,0,2,13,10,9,0,3,3,38,4,390,0,12
+"TP-44","Malaysia","Twin Peak","TP-block09","1.28",0,17,3,0,2,17,10,8.5,0,4,3,25,3,110,0,10
+"TP-45","Malaysia","Twin Peak","TP-block09","1.51",0,13,3,0,2,13,10,2,0,6,3,27,3,215,0,10
+"TP-46","Malaysia","Twin Peak","TP-block10","5.47",0,20,2,0,4,20,15,10,0,6,3,33,2,137,0,0
+"TP-47","Malaysia","Twin Peak","TP-block10","1.24",0,17,3,0,4,17,10,13.5,0,5,3,20,3,137,0,0
+"TP-48","Malaysia","Twin Peak","TP-block10","1.83",0,20,3,0,2,20,10,10,0,5,3,37,3,182,0,0
+"EC-01","Ecuador","CC NN Guayaquil","EC-CC NN Guayaquil","0.27",1,13,3,1,9,10,10,4,0,5,3,16,3,12,0,1
+"EC-02","Ecuador","CC NN Guayaquil","EC-CC NN Guayaquil",">1",0,17,3,0,12,10,10,4,0,5,3,16,3,12,0,1
+"EC-03","Ecuador","CC NN Guayaquil","EC-CC NN Guayaquil",">2",0,13,3,0,12,10,10,4,0,5,3,16,3,12,0,1
+"EC-04","Ecuador","Las Aguas","EC-Las Aguas",">3",0,20,3,0,12,10,10,4,0,5,3,16,3,12,0,1
+"EC-05","Ecuador","Bellavista","EC-Bellavista","0.6",1,13,4,1,15,8,10,4,0,5,3,16,3,12,0,1
+"EC-06","Ecuador","Santa Rosa","EC-Santa Rosa",">1",0,20,3,0,12,15,10,4,0,5,3,16,3,12,0,1
+"EC-07","Ecuador","Santa Rosa","EC-Santa Rosa",">2",0,20,3,0,12,10,10,4,0,5,3,16,3,12,0,1
+"EC-08","Ecuador","Coaque-S. Teresa","EC-Coaque-S. Teresa","0.73",1,17,4,1,15,8,10,4,0,5,3,16,3,12,0,1
+"EC-09","Ecuador","Cahuaji-Cotalo","EC-Cahuaji-Cotalo","0.25",1,20,4,1,15,10,10,4,0,5,3,16,3,12,0,1
+"EC-10","Ecuador","Cahuaji-Cotalo","EC-Cahuaji-Cotalo",">1",0,20,3,0,12,10,10,4,0,5,3,16,3,12,0,1
+"EC-11","Ecuador","Cahuaji-Cotalo","EC-Cahuaji-Cotalo","0.61",1,20,3,1,12,10,10,4,0,5,3,16,3,12,0,1
+"EC-12","Ecuador","Cahuaji-Cotalo","EC-Cahuaji-Cotalo","0.51",1,20,3,1,12,10,10,4,0,5,3,16,3,12,0,1
+"EC-13","Ecuador","Cascada","EC-Cascada","0.5",1,20,3,1,12,5,10,4,0,5,3,16,3,12,0,1
+"EC-14","Ecuador","Papallacta","EC-Papallacta","0.23",1,20,4,1,15,5,10,4,0,5,3,16,3,12,0,1
+"EC-15","Ecuador","El Cajas","EC-El Cajas",">1",0,20,3,0,9,5,10,4,0,5,3,16,3,12,0,1
+"EC-16","Ecuador","La Mesa","EC-La Mesa","0.33",1,17,4,1,15,10,10,4,0,5,3,16,3,12,0,1
+"EC-17","Ecuador","La Mesa","EC-La Mesa","0.77",1,8,3,1,12,10,10,4,0,5,3,16,3,12,0,1
+"EC-18","Ecuador","La Mesa","EC-La Mesa","0.58",1,13,4,1,15,15,10,4,0,5,3,16,3,12,0,1
+"EC-19","Ecuador","Pache-Pinas","EC-Pache-Pinas",">1",0,20,3,0,12,5,10,4,0,5,3,16,3,12,0,1
+"EC-20","Ecuador","Pacha-Ayapamba","EC-Pacha-Ayapamba","0.4",1,17,4,1,15,10,10,4,0,5,3,16,3,12,0,1
+"EC-21","Ecuador","Pacha-Ayapamba","EC-Pacha-Ayapamba","0.31",1,17,4,1,15,10,10,4,0,5,3,16,3,12,0,1
+"EC-22","Ecuador","Ambato-Guaranda","EC-Ambato-Guaranda",">1",0,20,3,0,9,10,10,4,0,5,3,16,3,12,0,1
+"EC-23","Ecuador","Ambato-Guaranda","EC-Ambato-Guaranda","0.14",1,13,4,1,15,10,10,4,0,5,3,16,3,12,0,1
+"EC-24","Ecuador","San Juan","EC-San Juan","0.62",1,13,3,1,12,10,10,4,0,5,3,16,3,12,0,1
+"EC-25","Ecuador","San Juan","EC-San Juan","0.59",1,17,3,1,12,10,10,4,0,5,3,16,3,12,0,1
+"EC-26","Ecuador","San Juan","EC-San Juan","0.83",1,20,3,1,12,10,10,4,0,5,3,16,3,12,0,1
+"EC-27/28","Ecuador","Cashisagua","EC-Cashisagua","0.33 (27-28)",1,17,3,0,12,10,10,4,0,5,3,16,3,12,0,1
+"EC-29","Ecuador","Cashisagua","EC-Cashisagua","0.13",1,20,3,1,12,10,10,4,0,5,3,16,3,12,0,1
+"EC-30","Ecuador","Gallo Rumi","EC-Gallo Rumi","1.16",0,13,4,0,15,10,10,4,0,5,3,16,3,12,0,1

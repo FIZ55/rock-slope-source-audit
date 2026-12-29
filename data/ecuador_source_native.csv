@@ -1,0 +1,30 @@
+"id","location","cluster","height","angle","rqd","jn","jrja","jwice","srf","qslope","observed","mode","fos_text","censored","fail"
+"EC-01","CC NN Guayaquil","EC-CC NN Guayaquil",10,85,70,9,0.759,0.05,10,0.03,"Unstable","Wedge","0.27",FALSE,1
+"EC-02","CC NN Guayaquil","EC-CC NN Guayaquil",4,30,75,12,0.75,0.3,10,0.141,"Stable","Planar",">1",TRUE,0
+"EC-03","CC NN Guayaquil","EC-CC NN Guayaquil",4,30,65,12,0.375,0.3,10,0.061,"Stable","Toppling",">2",TRUE,0
+"EC-04","Las Aguas","EC-Las Aguas",15,75,90,12,0.563,0.075,10,0.032,"Unstable","Toppling",">3",TRUE,0
+"EC-05","Bellavista","EC-Bellavista",18,50,60,15,0.375,0.7,8,0.131,"Q-stable","Planar","0.6",FALSE,1
+"EC-06","Santa Rosa","EC-Santa Rosa",2,10,98,12,0.375,0.5,15,0.102,"Stable","Toppling",">1",TRUE,0
+"EC-07","Santa Rosa","EC-Santa Rosa",3,20,99,12,0.375,0.5,10,0.155,"Stable","Toppling",">2",TRUE,0
+"EC-08","Coaque-S. Teresa","EC-Coaque-S. Teresa",12,70,80,15,0.044,0.7,8,0.02,"Unstable","Wedge","0.73",FALSE,1
+"EC-09","Cahuaji-Cotalo","EC-Cahuaji-Cotalo",60,80,90,15,0.075,0.5,10,0.023,"Unstable","Wedge","0.25",FALSE,1
+"EC-10","Cahuaji-Cotalo","EC-Cahuaji-Cotalo",55,75,90,12,0.083,0.5,10,0.031,"Unstable","Planar",">1",TRUE,0
+"EC-11","Cahuaji-Cotalo","EC-Cahuaji-Cotalo",60,65,95,12,0.063,0.5,10,0.025,"Unstable","Wedge","0.61",FALSE,1
+"EC-12","Cahuaji-Cotalo","EC-Cahuaji-Cotalo",70,75,95,12,0.038,0.5,10,0.015,"Unstable","Wedge","0.51",FALSE,1
+"EC-13","Cascada","EC-Cascada",60,75,95,12,0.563,0.7,5,0.623,"Q-stable","Planar","0.5",FALSE,1
+"EC-14","Papallacta","EC-Papallacta",18,90,90,15,0.38,0.6,5,0.27,"Unstable","Toppling","0.23",FALSE,1
+"EC-15","El Cajas","EC-El Cajas",13,77,100,9,0.38,0.6,5,0.5,"Q-stable","Planar",">1",TRUE,0
+"EC-16","La Mesa","EC-La Mesa",50,82,75,15,0.15,0.05,10,0.004,"Unstable","Toppling","0.33",FALSE,1
+"EC-17","La Mesa","EC-La Mesa",60,80,30,12,0.056,0.05,10,0.001,"Unstable","Wedge","0.77",FALSE,1
+"EC-18","La Mesa","EC-La Mesa",25,74,55,15,0.1,0.05,15,0.001,"Unstable","Toppling","0.58",FALSE,1
+"EC-19","Pache-Pinas","EC-Pache-Pinas",17,70,100,12,0.38,0.3,5,0.19,"Q-stable","Wedge",">1",TRUE,0
+"EC-20","Pacha-Ayapamba","EC-Pacha-Ayapamba",15,78,85,15,6.075,0.3,10,1.033,"Q-stable","Wedge","0.4",FALSE,1
+"EC-21","Pacha-Ayapamba","EC-Pacha-Ayapamba",25,85,80,15,6.075,0.3,10,0.972,"Q-stable","Wedge","0.31",FALSE,1
+"EC-22","Ambato-Guaranda","EC-Ambato-Guaranda",10,75,95,9,0.75,0.9,10,0.713,"Q-stable","Planar",">1",TRUE,0
+"EC-23","Ambato-Guaranda","EC-Ambato-Guaranda",18,77,65,15,0.083,0.7,10,0.025,"Unstable","Planar","0.14",FALSE,1
+"EC-24","San Juan","EC-San Juan",15,70,60,12,0.169,0.3,10,0.025,"Unstable","Wedge","0.62",FALSE,1
+"EC-25","San Juan","EC-San Juan",10,75,80,12,0.125,0.2,10,0.017,"Unstable","Toppling","0.59",FALSE,1
+"EC-26","San Juan","EC-San Juan",12,75,90,12,0.225,0.3,10,0.051,"Unstable","Wedge","0.83",FALSE,1
+"EC-27/28","Cashisagua","EC-Cashisagua",18.5,74.5,82.5,12,0.022,0.3,10,0.0045,"Unstable","Wedge","0.33 (27-28)",FALSE,1
+"EC-29","Cashisagua","EC-Cashisagua",30,80,95,12,0.375,0.3,10,0.089,"Unstable","Planar","0.13",FALSE,1
+"EC-30","Gallo Rumi","EC-Gallo Rumi",12,72,50,15,0.05,0.2,10,0.003,"Unstable","Wedge","1.16",FALSE,0

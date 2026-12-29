@@ -1,0 +1,13 @@
+"arm","null","condition_on_folds","distinct_arrangements","share_with_both_classes_in_every_test_fold","distinct_admissible_estimate","used","distinct_among_used","repeats_among_used","equal_to_observed","vectors_with_single_class_training_fold","smallest_number_unstable_in_training"
+"A","free",FALSE,208881138375,0.8978,208881138375,499,499,0,0,0,9
+"A","shift",FALSE,33750,0.97775,33750,499,495,4,1,0,10
+"A","free_c",TRUE,208881138375,0.8978,187533486033.075,499,499,0,0,0,9
+"A","block",TRUE,226800,0.8121,184184.28,499,499,0,0,0,8
+"B","free",FALSE,48372474150,0.9446,48372474150,499,499,0,0,0,10
+"B","shift",FALSE,32625,0.9267,32625,499,495,4,1,0,10
+"B","free_c",TRUE,48372474150,0.9446,45692639082.09,499,499,0,0,0,10
+"B","block",TRUE,68039.9999999999,0.8676,59031.5039999999,499,496,3,0,0,10
+"C","free",FALSE,48372474150,0.9446,48372474150,499,499,0,0,0,10
+"C","shift",FALSE,32625,0.9267,32625,499,495,4,1,0,10
+"C","free_c",TRUE,48372474150,0.9446,45692639082.09,499,499,0,0,0,10
+"C","block",TRUE,68039.9999999999,0.8676,59031.5039999999,499,496,3,0,0,10

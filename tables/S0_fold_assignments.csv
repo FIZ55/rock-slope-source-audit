@@ -1,0 +1,481 @@
+"repeat_id","scope","cluster","fold"
+1,"pooled","BM-block01",4
+1,"pooled","BM-block02",5
+1,"pooled","BM-block03",2
+1,"pooled","BM-block04",3
+1,"pooled","BM-block05",5
+1,"pooled","BM-block06",3
+1,"pooled","TP-block01",1
+1,"pooled","TP-block02",4
+1,"pooled","TP-block03",2
+1,"pooled","TP-block04",4
+1,"pooled","TP-block05",3
+1,"pooled","TP-block06",5
+1,"pooled","TP-block07",2
+1,"pooled","TP-block08",2
+1,"pooled","TP-block09",1
+1,"pooled","TP-block10",1
+1,"pooled","EC-CC NN Guayaquil",4
+1,"pooled","EC-Las Aguas",3
+1,"pooled","EC-Bellavista",5
+1,"pooled","EC-Santa Rosa",5
+1,"pooled","EC-Coaque-S. Teresa",1
+1,"pooled","EC-Cahuaji-Cotalo",2
+1,"pooled","EC-Cascada",2
+1,"pooled","EC-Papallacta",3
+1,"pooled","EC-El Cajas",4
+1,"pooled","EC-La Mesa",4
+1,"pooled","EC-Pache-Pinas",1
+1,"pooled","EC-Pacha-Ayapamba",1
+1,"pooled","EC-Ambato-Guaranda",5
+1,"pooled","EC-San Juan",2
+1,"pooled","EC-Cashisagua",2
+1,"pooled","EC-Gallo Rumi",3
+1,"ecuador","EC-CC NN Guayaquil",4
+1,"ecuador","EC-Las Aguas",3
+1,"ecuador","EC-Bellavista",2
+1,"ecuador","EC-Santa Rosa",2
+1,"ecuador","EC-Coaque-S. Teresa",4
+1,"ecuador","EC-Cahuaji-Cotalo",4
+1,"ecuador","EC-Cascada",2
+1,"ecuador","EC-Papallacta",3
+1,"ecuador","EC-El Cajas",1
+1,"ecuador","EC-La Mesa",1
+1,"ecuador","EC-Pache-Pinas",5
+1,"ecuador","EC-Pacha-Ayapamba",1
+1,"ecuador","EC-Ambato-Guaranda",5
+1,"ecuador","EC-San Juan",3
+1,"ecuador","EC-Cashisagua",5
+1,"ecuador","EC-Gallo Rumi",4
+2,"pooled","BM-block01",2
+2,"pooled","BM-block02",3
+2,"pooled","BM-block03",5
+2,"pooled","BM-block04",1
+2,"pooled","BM-block05",2
+2,"pooled","BM-block06",2
+2,"pooled","TP-block01",3
+2,"pooled","TP-block02",4
+2,"pooled","TP-block03",5
+2,"pooled","TP-block04",1
+2,"pooled","TP-block05",2
+2,"pooled","TP-block06",5
+2,"pooled","TP-block07",3
+2,"pooled","TP-block08",4
+2,"pooled","TP-block09",1
+2,"pooled","TP-block10",4
+2,"pooled","EC-CC NN Guayaquil",4
+2,"pooled","EC-Las Aguas",3
+2,"pooled","EC-Bellavista",5
+2,"pooled","EC-Santa Rosa",2
+2,"pooled","EC-Coaque-S. Teresa",4
+2,"pooled","EC-Cahuaji-Cotalo",1
+2,"pooled","EC-Cascada",3
+2,"pooled","EC-Papallacta",1
+2,"pooled","EC-El Cajas",5
+2,"pooled","EC-La Mesa",3
+2,"pooled","EC-Pache-Pinas",5
+2,"pooled","EC-Pacha-Ayapamba",1
+2,"pooled","EC-Ambato-Guaranda",1
+2,"pooled","EC-San Juan",2
+2,"pooled","EC-Cashisagua",4
+2,"pooled","EC-Gallo Rumi",2
+2,"ecuador","EC-CC NN Guayaquil",4
+2,"ecuador","EC-Las Aguas",3
+2,"ecuador","EC-Bellavista",1
+2,"ecuador","EC-Santa Rosa",2
+2,"ecuador","EC-Coaque-S. Teresa",5
+2,"ecuador","EC-Cahuaji-Cotalo",1
+2,"ecuador","EC-Cascada",2
+2,"ecuador","EC-Papallacta",3
+2,"ecuador","EC-El Cajas",4
+2,"ecuador","EC-La Mesa",5
+2,"ecuador","EC-Pache-Pinas",2
+2,"ecuador","EC-Pacha-Ayapamba",1
+2,"ecuador","EC-Ambato-Guaranda",5
+2,"ecuador","EC-San Juan",2
+2,"ecuador","EC-Cashisagua",3
+2,"ecuador","EC-Gallo Rumi",4
+3,"pooled","BM-block01",1
+3,"pooled","BM-block02",4
+3,"pooled","BM-block03",3
+3,"pooled","BM-block04",1
+3,"pooled","BM-block05",1
+3,"pooled","BM-block06",1
+3,"pooled","TP-block01",5
+3,"pooled","TP-block02",4
+3,"pooled","TP-block03",2
+3,"pooled","TP-block04",5
+3,"pooled","TP-block05",3
+3,"pooled","TP-block06",4
+3,"pooled","TP-block07",2
+3,"pooled","TP-block08",3
+3,"pooled","TP-block09",2
+3,"pooled","TP-block10",5
+3,"pooled","EC-CC NN Guayaquil",3
+3,"pooled","EC-Las Aguas",3
+3,"pooled","EC-Bellavista",5
+3,"pooled","EC-Santa Rosa",4
+3,"pooled","EC-Coaque-S. Teresa",2
+3,"pooled","EC-Cahuaji-Cotalo",1
+3,"pooled","EC-Cascada",1
+3,"pooled","EC-Papallacta",4
+3,"pooled","EC-El Cajas",5
+3,"pooled","EC-La Mesa",3
+3,"pooled","EC-Pache-Pinas",2
+3,"pooled","EC-Pacha-Ayapamba",5
+3,"pooled","EC-Ambato-Guaranda",2
+3,"pooled","EC-San Juan",2
+3,"pooled","EC-Cashisagua",4
+3,"pooled","EC-Gallo Rumi",1
+3,"ecuador","EC-CC NN Guayaquil",3
+3,"ecuador","EC-Las Aguas",4
+3,"ecuador","EC-Bellavista",4
+3,"ecuador","EC-Santa Rosa",1
+3,"ecuador","EC-Coaque-S. Teresa",3
+3,"ecuador","EC-Cahuaji-Cotalo",4
+3,"ecuador","EC-Cascada",2
+3,"ecuador","EC-Papallacta",5
+3,"ecuador","EC-El Cajas",2
+3,"ecuador","EC-La Mesa",1
+3,"ecuador","EC-Pache-Pinas",2
+3,"ecuador","EC-Pacha-Ayapamba",4
+3,"ecuador","EC-Ambato-Guaranda",1
+3,"ecuador","EC-San Juan",5
+3,"ecuador","EC-Cashisagua",3
+3,"ecuador","EC-Gallo Rumi",5
+4,"pooled","BM-block01",2
+4,"pooled","BM-block02",1
+4,"pooled","BM-block03",4
+4,"pooled","BM-block04",1
+4,"pooled","BM-block05",5
+4,"pooled","BM-block06",2
+4,"pooled","TP-block01",3
+4,"pooled","TP-block02",4
+4,"pooled","TP-block03",2
+4,"pooled","TP-block04",4
+4,"pooled","TP-block05",1
+4,"pooled","TP-block06",5
+4,"pooled","TP-block07",5
+4,"pooled","TP-block08",3
+4,"pooled","TP-block09",3
+4,"pooled","TP-block10",2
+4,"pooled","EC-CC NN Guayaquil",4
+4,"pooled","EC-Las Aguas",1
+4,"pooled","EC-Bellavista",4
+4,"pooled","EC-Santa Rosa",2
+4,"pooled","EC-Coaque-S. Teresa",3
+4,"pooled","EC-Cahuaji-Cotalo",5
+4,"pooled","EC-Cascada",2
+4,"pooled","EC-Papallacta",4
+4,"pooled","EC-El Cajas",1
+4,"pooled","EC-La Mesa",2
+4,"pooled","EC-Pache-Pinas",3
+4,"pooled","EC-Pacha-Ayapamba",2
+4,"pooled","EC-Ambato-Guaranda",5
+4,"pooled","EC-San Juan",1
+4,"pooled","EC-Cashisagua",3
+4,"pooled","EC-Gallo Rumi",5
+4,"ecuador","EC-CC NN Guayaquil",1
+4,"ecuador","EC-Las Aguas",2
+4,"ecuador","EC-Bellavista",3
+4,"ecuador","EC-Santa Rosa",5
+4,"ecuador","EC-Coaque-S. Teresa",4
+4,"ecuador","EC-Cahuaji-Cotalo",4
+4,"ecuador","EC-Cascada",2
+4,"ecuador","EC-Papallacta",3
+4,"ecuador","EC-El Cajas",5
+4,"ecuador","EC-La Mesa",4
+4,"ecuador","EC-Pache-Pinas",3
+4,"ecuador","EC-Pacha-Ayapamba",4
+4,"ecuador","EC-Ambato-Guaranda",2
+4,"ecuador","EC-San Juan",5
+4,"ecuador","EC-Cashisagua",1
+4,"ecuador","EC-Gallo Rumi",1
+5,"pooled","BM-block01",2
+5,"pooled","BM-block02",1
+5,"pooled","BM-block03",1
+5,"pooled","BM-block04",5
+5,"pooled","BM-block05",1
+5,"pooled","BM-block06",2
+5,"pooled","TP-block01",4
+5,"pooled","TP-block02",2
+5,"pooled","TP-block03",3
+5,"pooled","TP-block04",5
+5,"pooled","TP-block05",3
+5,"pooled","TP-block06",4
+5,"pooled","TP-block07",5
+5,"pooled","TP-block08",5
+5,"pooled","TP-block09",3
+5,"pooled","TP-block10",4
+5,"pooled","EC-CC NN Guayaquil",3
+5,"pooled","EC-Las Aguas",3
+5,"pooled","EC-Bellavista",2
+5,"pooled","EC-Santa Rosa",5
+5,"pooled","EC-Coaque-S. Teresa",1
+5,"pooled","EC-Cahuaji-Cotalo",5
+5,"pooled","EC-Cascada",3
+5,"pooled","EC-Papallacta",4
+5,"pooled","EC-El Cajas",4
+5,"pooled","EC-La Mesa",2
+5,"pooled","EC-Pache-Pinas",3
+5,"pooled","EC-Pacha-Ayapamba",1
+5,"pooled","EC-Ambato-Guaranda",2
+5,"pooled","EC-San Juan",5
+5,"pooled","EC-Cashisagua",4
+5,"pooled","EC-Gallo Rumi",1
+5,"ecuador","EC-CC NN Guayaquil",4
+5,"ecuador","EC-Las Aguas",3
+5,"ecuador","EC-Bellavista",5
+5,"ecuador","EC-Santa Rosa",3
+5,"ecuador","EC-Coaque-S. Teresa",3
+5,"ecuador","EC-Cahuaji-Cotalo",5
+5,"ecuador","EC-Cascada",3
+5,"ecuador","EC-Papallacta",4
+5,"ecuador","EC-El Cajas",2
+5,"ecuador","EC-La Mesa",5
+5,"ecuador","EC-Pache-Pinas",4
+5,"ecuador","EC-Pacha-Ayapamba",1
+5,"ecuador","EC-Ambato-Guaranda",2
+5,"ecuador","EC-San Juan",1
+5,"ecuador","EC-Cashisagua",2
+5,"ecuador","EC-Gallo Rumi",1
+6,"pooled","BM-block01",3
+6,"pooled","BM-block02",2
+6,"pooled","BM-block03",4
+6,"pooled","BM-block04",3
+6,"pooled","BM-block05",4
+6,"pooled","BM-block06",1
+6,"pooled","TP-block01",1
+6,"pooled","TP-block02",1
+6,"pooled","TP-block03",2
+6,"pooled","TP-block04",5
+6,"pooled","TP-block05",1
+6,"pooled","TP-block06",3
+6,"pooled","TP-block07",5
+6,"pooled","TP-block08",2
+6,"pooled","TP-block09",5
+6,"pooled","TP-block10",4
+6,"pooled","EC-CC NN Guayaquil",5
+6,"pooled","EC-Las Aguas",5
+6,"pooled","EC-Bellavista",4
+6,"pooled","EC-Santa Rosa",1
+6,"pooled","EC-Coaque-S. Teresa",5
+6,"pooled","EC-Cahuaji-Cotalo",4
+6,"pooled","EC-Cascada",1
+6,"pooled","EC-Papallacta",1
+6,"pooled","EC-El Cajas",2
+6,"pooled","EC-La Mesa",2
+6,"pooled","EC-Pache-Pinas",3
+6,"pooled","EC-Pacha-Ayapamba",3
+6,"pooled","EC-Ambato-Guaranda",4
+6,"pooled","EC-San Juan",3
+6,"pooled","EC-Cashisagua",5
+6,"pooled","EC-Gallo Rumi",2
+6,"ecuador","EC-CC NN Guayaquil",2
+6,"ecuador","EC-Las Aguas",2
+6,"ecuador","EC-Bellavista",1
+6,"ecuador","EC-Santa Rosa",1
+6,"ecuador","EC-Coaque-S. Teresa",3
+6,"ecuador","EC-Cahuaji-Cotalo",5
+6,"ecuador","EC-Cascada",1
+6,"ecuador","EC-Papallacta",3
+6,"ecuador","EC-El Cajas",1
+6,"ecuador","EC-La Mesa",4
+6,"ecuador","EC-Pache-Pinas",4
+6,"ecuador","EC-Pacha-Ayapamba",5
+6,"ecuador","EC-Ambato-Guaranda",3
+6,"ecuador","EC-San Juan",2
+6,"ecuador","EC-Cashisagua",4
+6,"ecuador","EC-Gallo Rumi",5
+7,"pooled","BM-block01",5
+7,"pooled","BM-block02",3
+7,"pooled","BM-block03",5
+7,"pooled","BM-block04",4
+7,"pooled","BM-block05",1
+7,"pooled","BM-block06",1
+7,"pooled","TP-block01",1
+7,"pooled","TP-block02",2
+7,"pooled","TP-block03",3
+7,"pooled","TP-block04",2
+7,"pooled","TP-block05",2
+7,"pooled","TP-block06",3
+7,"pooled","TP-block07",4
+7,"pooled","TP-block08",4
+7,"pooled","TP-block09",1
+7,"pooled","TP-block10",5
+7,"pooled","EC-CC NN Guayaquil",2
+7,"pooled","EC-Las Aguas",3
+7,"pooled","EC-Bellavista",2
+7,"pooled","EC-Santa Rosa",5
+7,"pooled","EC-Coaque-S. Teresa",1
+7,"pooled","EC-Cahuaji-Cotalo",5
+7,"pooled","EC-Cascada",5
+7,"pooled","EC-Papallacta",1
+7,"pooled","EC-El Cajas",4
+7,"pooled","EC-La Mesa",3
+7,"pooled","EC-Pache-Pinas",4
+7,"pooled","EC-Pacha-Ayapamba",4
+7,"pooled","EC-Ambato-Guaranda",4
+7,"pooled","EC-San Juan",1
+7,"pooled","EC-Cashisagua",3
+7,"pooled","EC-Gallo Rumi",2
+7,"ecuador","EC-CC NN Guayaquil",5
+7,"ecuador","EC-Las Aguas",4
+7,"ecuador","EC-Bellavista",3
+7,"ecuador","EC-Santa Rosa",3
+7,"ecuador","EC-Coaque-S. Teresa",4
+7,"ecuador","EC-Cahuaji-Cotalo",1
+7,"ecuador","EC-Cascada",3
+7,"ecuador","EC-Papallacta",4
+7,"ecuador","EC-El Cajas",2
+7,"ecuador","EC-La Mesa",1
+7,"ecuador","EC-Pache-Pinas",1
+7,"ecuador","EC-Pacha-Ayapamba",2
+7,"ecuador","EC-Ambato-Guaranda",5
+7,"ecuador","EC-San Juan",5
+7,"ecuador","EC-Cashisagua",2
+7,"ecuador","EC-Gallo Rumi",4
+8,"pooled","BM-block01",4
+8,"pooled","BM-block02",5
+8,"pooled","BM-block03",2
+8,"pooled","BM-block04",4
+8,"pooled","BM-block05",4
+8,"pooled","BM-block06",3
+8,"pooled","TP-block01",1
+8,"pooled","TP-block02",3
+8,"pooled","TP-block03",5
+8,"pooled","TP-block04",2
+8,"pooled","TP-block05",3
+8,"pooled","TP-block06",5
+8,"pooled","TP-block07",1
+8,"pooled","TP-block08",2
+8,"pooled","TP-block09",5
+8,"pooled","TP-block10",1
+8,"pooled","EC-CC NN Guayaquil",3
+8,"pooled","EC-Las Aguas",5
+8,"pooled","EC-Bellavista",2
+8,"pooled","EC-Santa Rosa",3
+8,"pooled","EC-Coaque-S. Teresa",1
+8,"pooled","EC-Cahuaji-Cotalo",4
+8,"pooled","EC-Cascada",2
+8,"pooled","EC-Papallacta",5
+8,"pooled","EC-El Cajas",4
+8,"pooled","EC-La Mesa",1
+8,"pooled","EC-Pache-Pinas",5
+8,"pooled","EC-Pacha-Ayapamba",1
+8,"pooled","EC-Ambato-Guaranda",4
+8,"pooled","EC-San Juan",4
+8,"pooled","EC-Cashisagua",2
+8,"pooled","EC-Gallo Rumi",3
+8,"ecuador","EC-CC NN Guayaquil",5
+8,"ecuador","EC-Las Aguas",4
+8,"ecuador","EC-Bellavista",2
+8,"ecuador","EC-Santa Rosa",1
+8,"ecuador","EC-Coaque-S. Teresa",4
+8,"ecuador","EC-Cahuaji-Cotalo",3
+8,"ecuador","EC-Cascada",3
+8,"ecuador","EC-Papallacta",2
+8,"ecuador","EC-El Cajas",2
+8,"ecuador","EC-La Mesa",1
+8,"ecuador","EC-Pache-Pinas",3
+8,"ecuador","EC-Pacha-Ayapamba",5
+8,"ecuador","EC-Ambato-Guaranda",4
+8,"ecuador","EC-San Juan",1
+8,"ecuador","EC-Cashisagua",4
+8,"ecuador","EC-Gallo Rumi",5
+9,"pooled","BM-block01",3
+9,"pooled","BM-block02",4
+9,"pooled","BM-block03",1
+9,"pooled","BM-block04",4
+9,"pooled","BM-block05",3
+9,"pooled","BM-block06",5
+9,"pooled","TP-block01",1
+9,"pooled","TP-block02",2
+9,"pooled","TP-block03",1
+9,"pooled","TP-block04",5
+9,"pooled","TP-block05",5
+9,"pooled","TP-block06",3
+9,"pooled","TP-block07",2
+9,"pooled","TP-block08",2
+9,"pooled","TP-block09",4
+9,"pooled","TP-block10",2
+9,"pooled","EC-CC NN Guayaquil",4
+9,"pooled","EC-Las Aguas",3
+9,"pooled","EC-Bellavista",5
+9,"pooled","EC-Santa Rosa",5
+9,"pooled","EC-Coaque-S. Teresa",3
+9,"pooled","EC-Cahuaji-Cotalo",4
+9,"pooled","EC-Cascada",2
+9,"pooled","EC-Papallacta",4
+9,"pooled","EC-El Cajas",3
+9,"pooled","EC-La Mesa",5
+9,"pooled","EC-Pache-Pinas",2
+9,"pooled","EC-Pacha-Ayapamba",5
+9,"pooled","EC-Ambato-Guaranda",1
+9,"pooled","EC-San Juan",2
+9,"pooled","EC-Cashisagua",1
+9,"pooled","EC-Gallo Rumi",1
+9,"ecuador","EC-CC NN Guayaquil",4
+9,"ecuador","EC-Las Aguas",5
+9,"ecuador","EC-Bellavista",1
+9,"ecuador","EC-Santa Rosa",1
+9,"ecuador","EC-Coaque-S. Teresa",3
+9,"ecuador","EC-Cahuaji-Cotalo",4
+9,"ecuador","EC-Cascada",2
+9,"ecuador","EC-Papallacta",1
+9,"ecuador","EC-El Cajas",2
+9,"ecuador","EC-La Mesa",3
+9,"ecuador","EC-Pache-Pinas",3
+9,"ecuador","EC-Pacha-Ayapamba",4
+9,"ecuador","EC-Ambato-Guaranda",5
+9,"ecuador","EC-San Juan",5
+9,"ecuador","EC-Cashisagua",2
+9,"ecuador","EC-Gallo Rumi",1
+10,"pooled","BM-block01",3
+10,"pooled","BM-block02",1
+10,"pooled","BM-block03",1
+10,"pooled","BM-block04",5
+10,"pooled","BM-block05",3
+10,"pooled","BM-block06",4
+10,"pooled","TP-block01",2
+10,"pooled","TP-block02",2
+10,"pooled","TP-block03",2
+10,"pooled","TP-block04",4
+10,"pooled","TP-block05",3
+10,"pooled","TP-block06",2
+10,"pooled","TP-block07",5
+10,"pooled","TP-block08",5
+10,"pooled","TP-block09",4
+10,"pooled","TP-block10",1
+10,"pooled","EC-CC NN Guayaquil",1
+10,"pooled","EC-Las Aguas",3
+10,"pooled","EC-Bellavista",3
+10,"pooled","EC-Santa Rosa",2
+10,"pooled","EC-Coaque-S. Teresa",5
+10,"pooled","EC-Cahuaji-Cotalo",3
+10,"pooled","EC-Cascada",1
+10,"pooled","EC-Papallacta",5
+10,"pooled","EC-El Cajas",4
+10,"pooled","EC-La Mesa",4
+10,"pooled","EC-Pache-Pinas",2
+10,"pooled","EC-Pacha-Ayapamba",2
+10,"pooled","EC-Ambato-Guaranda",4
+10,"pooled","EC-San Juan",1
+10,"pooled","EC-Cashisagua",3
+10,"pooled","EC-Gallo Rumi",5
+10,"ecuador","EC-CC NN Guayaquil",3
+10,"ecuador","EC-Las Aguas",4
+10,"ecuador","EC-Bellavista",4
+10,"ecuador","EC-Santa Rosa",5
+10,"ecuador","EC-Coaque-S. Teresa",3
+10,"ecuador","EC-Cahuaji-Cotalo",1
+10,"ecuador","EC-Cascada",3
+10,"ecuador","EC-Papallacta",2
+10,"ecuador","EC-El Cajas",2
+10,"ecuador","EC-La Mesa",1
+10,"ecuador","EC-Pache-Pinas",2
+10,"ecuador","EC-Pacha-Ayapamba",5
+10,"ecuador","EC-Ambato-Guaranda",5
+10,"ecuador","EC-San Juan",4
+10,"ecuador","EC-Cashisagua",2
+10,"ecuador","EC-Gallo Rumi",1
